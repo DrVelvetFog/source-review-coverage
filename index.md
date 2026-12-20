@@ -23,6 +23,8 @@ Submitted to the in-toto attestation framework as [in-toto/attestation#581](http
 
 ## What a passing result does not establish
 
-Not correctness. Not that a human read anything. Not truthful authorship. Not independence
-of the signers. Not existence at a stated time. And not compliance with any regulation — a
+Not correctness. Not that a human read anything. Not that anyone read the change together
+with what moved under it: a `replay` result covers the shipped bytes, not how they behave on
+the new base, so a consumer who needs that can accept `identity` alone. Not truthful
+authorship. Not independence of the signers. Not existence at a stated time. And not compliance with any regulation — a
 record may be evidence submitted toward an obligation, never a certificate of meeting one.
