@@ -79,5 +79,6 @@ review and why the fifty-repository test (CE-014) is the real one.
   repository. Kept as a warning, not silenced.
 
 A pass establishes review coverage and nothing else: not correctness, not that a human
-read anything, not truthful authorship, not reviewer independence, not existence at a
-time, not compliance.
+read anything, not that anyone read the change together with what moved under it (a
+replay covers the bytes, not how they behave on the new base), not truthful authorship,
+not reviewer independence, not existence at a time, not compliance.

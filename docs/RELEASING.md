@@ -44,5 +44,6 @@ consumers on `@v1` pick each release up on their next run and do nothing.
 ## The closing line
 
 > A pass establishes review coverage and nothing else: not correctness, not that a human
-> read anything, not truthful authorship, not reviewer independence, not existence at a
-> time, not compliance.
+> read anything, not that anyone read the change together with what moved under it (a
+> replay covers the bytes, not how they behave on the new base), not truthful authorship,
+> not reviewer independence, not existence at a time, not compliance.
