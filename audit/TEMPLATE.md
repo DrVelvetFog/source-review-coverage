@@ -63,8 +63,9 @@ One per item. Severity is about *what the evidence shows*, not about what it mig
 ## 6. What this audit does not establish
 
 A pass establishes review coverage and nothing else: not correctness, not that a human
-read anything, not truthful authorship, not reviewer independence, not existence at a
-time, not compliance.
+read anything, not that anyone read the change together with what moved under it (a
+replay covers the bytes, not how they behave on the new base), not truthful authorship,
+not reviewer independence, not existence at a time, not compliance.
 
 In addition, for this audit: the sampled range is the most recent *N* commits of each
 kind, not all history; a residual is unreviewed content, not necessarily wrong content;
