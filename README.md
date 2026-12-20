@@ -71,7 +71,7 @@ anyone read the change together with what moved under it: a `replay` result cove
 shipped bytes, not how they behave on the new base, so a consumer who needs that can accept
 `identity` alone. Not truthful authorship. Not reviewer independence. Not existence at a stated time. And not
 compliance with any regulation: a record may be evidence submitted toward an obligation,
-never a certificate of meeting one. Specification §6 is the authority.
+never a certificate of meeting one.
 
 ## The predicate
 
@@ -87,8 +87,9 @@ by the same system that performed the merge, to a consumer who cannot check it.
 This predicate replaces the assertion with something recomputable — which tree each approval
 covered, which tree shipped, and how one became the other. Where they cannot be reconciled,
 a verifier emits the specific bytes that shipped with no approval covering them. Measured
-against 810 production merges across three repositories, every merge was explained as
-identity or replay, with zero false positives (specification, Appendix A).
+against 810 production merges across three repositories: 511 identity, 235 replay and 64
+residuals, every residual a conflict resolution, with no false positives and nothing left
+unexplained ([validation](docs/validation.md)).
 
 ## Status
 
