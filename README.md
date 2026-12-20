@@ -66,8 +66,10 @@ Details: [docs/verify.md](docs/verify.md). A runnable, offline walk-through is
 
 ## What a pass does not establish
 
-Review coverage, and only that. Not correctness. Not that a human read anything. Not
-truthful authorship. Not reviewer independence. Not existence at a stated time. And not
+Review coverage, and only that. Not correctness. Not that a human read anything. Not that
+anyone read the change together with what moved under it: a `replay` result covers the
+shipped bytes, not how they behave on the new base, so a consumer who needs that can accept
+`identity` alone. Not truthful authorship. Not reviewer independence. Not existence at a stated time. And not
 compliance with any regulation: a record may be evidence submitted toward an obligation,
 never a certificate of meeting one. Specification §6 is the authority.
 
