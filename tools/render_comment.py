@@ -19,8 +19,9 @@ import sys
 
 MARKER = "<!-- source-review-coverage -->"
 SIX = ("A pass establishes review coverage and nothing else: not correctness, not that a human "
-       "read anything, not truthful authorship, not reviewer independence, not existence at a "
-       "time, not compliance.")
+       "read anything, not that anyone read the change together with what moved under it (a "
+       "replay covers the bytes, not how they behave on the new base), not truthful authorship, "
+       "not reviewer independence, not existence at a time, not compliance.")
 
 
 def short(h):

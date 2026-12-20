@@ -177,7 +177,8 @@ with open(f"{out}/summary.md", "w") as f:
     if residual:
         f.write("\n**Residual — bytes that shipped with no approval covering them:**\n\n```diff\n" + residual[:20000] + "\n```\n")
     f.write("\nA pass establishes review coverage. It does not establish correctness, that a human read anything, "
-            "truthful authorship, reviewer independence, existence at a time, or compliance (spec §6).\n")
+            "that anyone read the change together with what moved under it, truthful authorship, "
+            "reviewer independence, existence at a time, or compliance.\n")
 rc = 0
 if fail_on == "signature":
     if sign and sig != "PASS": rc = 1
